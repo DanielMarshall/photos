@@ -21225,5 +21225,159 @@
         "url": "https://en.wikipedia.org/wiki/Servaea_incana"
       }
     ]
+  },
+  {
+    "thumb": "images/thumbs/22112026-110816pb220020-garden-macrospider-nest-16stacked.jpg",
+    "medium": "images/medium/22112026-110816pb220020-garden-macrospider-nest-16stacked.jpg",
+    "full": "images/full/22112026-110816pb220020-garden-macrospider-nest-16stacked.jpg",
+    "original_filename": "22112026_110816PB220020 garden macrospider nest 16stacked.jpg",
+    "caption": "22112026 110816PB220020 garden macrospider nest 16stacked",
+    "title": "Spider Nursery",
+    "description": "A spider's silk nest tucked into the fold of a chewed leaf, dotted with small holes, likely where the spiderlings made their way out. 16-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:11:22 11:08:16"
+    },
+    "size": [
+      5080,
+      3830
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.03362734288864388,
+      0.943778801843318,
+      0.8511576626240352
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "samples": [
+      "22112026_110816PB220020 garden macro.tif"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/22112026-110816pb220020-garden-macro.jpg",
+    "medium": "images/medium/22112026-110816pb220020-garden-macro.jpg",
+    "full": "images/full/22112026-110816pb220020-garden-macro.jpg",
+    "original_filename": "22112026_110816PB220020 garden macro.tif",
+    "caption": "22112026 110816PB220020 garden macro.tif",
+    "title": "Spider Nursery: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:11:22 11:08:16"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "sample_of": "22112026_110816PB220020 garden macrospider nest 16stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/22112026-111324pb220309-garden-macrofly-17stacked.jpg",
+    "medium": "images/medium/22112026-111324pb220309-garden-macrofly-17stacked.jpg",
+    "full": "images/full/22112026-111324pb220309-garden-macrofly-17stacked.jpg",
+    "original_filename": "22112026_111324PB220309 garden macrofly 17stacked.jpg",
+    "caption": "22112026 111324PB220309 garden macrofly 17stacked",
+    "title": "Green Bottle Fly",
+    "description": "A metallic green bottle fly hanging under a flower bud, strands of spider silk around it. 17-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:11:22 11:13:24"
+    },
+    "size": [
+      4614,
+      3538
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.03315217391304348,
+      0.943778801843318,
+      0.8532608695652174
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "links": [
+      {
+        "label": "Green bottle fly (Lucilia)",
+        "url": "https://en.wikipedia.org/wiki/Lucilia_(fly)"
+      }
+    ],
+    "samples": [
+      "22112026_111324PB220309 garden macro.tif"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/22112026-111324pb220309-garden-macro.jpg",
+    "medium": "images/medium/22112026-111324pb220309-garden-macro.jpg",
+    "full": "images/full/22112026-111324pb220309-garden-macro.jpg",
+    "original_filename": "22112026_111324PB220309 garden macro.tif",
+    "caption": "22112026 111324PB220309 garden macro.tif",
+    "title": "Green Bottle Fly: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:11:22 11:13:24"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "sample_of": "22112026_111324PB220309 garden macrofly 17stacked.jpg"
   }
 ]

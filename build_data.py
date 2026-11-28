@@ -112,6 +112,8 @@ SOURCE_MAP['26102026_175136PA260115 huntsman 70stacked.jpg'] = os.path.join(EXPO
 SOURCE_MAP['26102026_175345PA260223 huntsman 92stacked.jpg'] = os.path.join(EXPORTS, '26102026_175345PA260223 huntsman.tif')
 SOURCE_MAP['26102026_175834PA260330 huntsman 72stacked.jpg'] = os.path.join(EXPORTS, '26102026_175834PA260330 huntsman.tif')
 SOURCE_MAP['26102026_180834PA260530 huntsman 95stack.jpg'] = os.path.join(EXPORTS, '26102026_180834PA260530 huntsman.tif')
+SOURCE_MAP['22112026_110816PB220020 garden macrospider nest 16stacked.jpg'] = os.path.join(EXPORTS, '22112026_110816PB220020 garden macro.tif')
+SOURCE_MAP['22112026_111324PB220309 garden macrofly 17stacked.jpg'] = os.path.join(EXPORTS, '22112026_111324PB220309 garden macro.tif')
 SOURCE_MAP['20261031_104244PA310211 scorpion 32stacked.jpg'] = os.path.join(EXPORTS, '20261031_104244PA310211.tif')
 SOURCE_MAP['20261031_104321PA310283 scorpion 18stacked.jpg'] = os.path.join(EXPORTS, '20261031_104321PA310283 scorpion.tif')
 SOURCE_MAP['20261031_104420PA310358 scorpian 48stacked.jpg'] = os.path.join(EXPORTS, '20261031_104420PA310358 scorpian.tif')
@@ -997,6 +999,11 @@ TITLES = {
     '20261031_114023PA310972 isopod.tif': ('Dusty Pill Isopod III', ''),
     '20261031_114442PA311051 jumping spider.tif': ('Bark Jumping Spider on a Fingertip', 'A patterned giant bark jumping spider (Servaea incana), small enough to sit on a fingertip.'),
     '20261031_114445PA311053 jumping spider.tif': ('Bark Jumping Spider on a Fingertip II', ''),
+    # 22 Nov: garden macro (Zerene)
+    '22112026_110816PB220020 garden macrospider nest 16stacked.jpg': ('Spider Nursery', "A spider's silk nest tucked into the fold of a chewed leaf, dotted with small holes, likely where the spiderlings made their way out. 16-photo stack, combined in Zerene Stacker."),
+    '22112026_110816PB220020 garden macro.tif': ('Spider Nursery: Example Slice', 'Sample stack slice'),
+    '22112026_111324PB220309 garden macrofly 17stacked.jpg': ('Green Bottle Fly', 'A metallic green bottle fly hanging under a flower bud, strands of spider silk around it. 17-photo stack, combined in Zerene Stacker.'),
+    '22112026_111324PB220309 garden macro.tif': ('Green Bottle Fly: Example Slice', 'Sample stack slice'),
     # Tarban Creek flying foxes, 4 Oct
     "bats at tarban creek/PA040150.JPG": ("Wrapped Up", ""),
     "bats at tarban creek/PA040164.JPG": ("Grey-headed Flying Fox", ""),
@@ -1336,6 +1343,7 @@ WIKI_CITRUS = ('Citrus', 'https://en.wikipedia.org/wiki/Citrus')
 WIKI_THYNNID = ('Flower wasps (Thynnidae)', 'https://en.wikipedia.org/wiki/Thynnidae')
 WIKI_YELLOW_ADMIRAL = ('Yellow admiral (Vanessa itea)', 'https://en.wikipedia.org/wiki/Yellow_admiral')
 WIKI_HUNTSMAN = ('Huntsman spider (Sparassidae)', 'https://en.wikipedia.org/wiki/Huntsman_spider')
+WIKI_LUCILIA = ('Green bottle fly (Lucilia)', 'https://en.wikipedia.org/wiki/Lucilia_(fly)')
 WIKI_HORMURUS = ('Rainforest scorpions (Hormurus)', 'https://en.wikipedia.org/wiki/Hormurus')
 WIKI_PANDERCETES = ('Lichen huntsman (Pandercetes)', 'https://en.wikipedia.org/wiki/Pandercetes')
 WIKI_WOODLOUSE = ('Isopods (woodlice)', 'https://en.wikipedia.org/wiki/Woodlouse')
@@ -1545,6 +1553,7 @@ WIKI_LINKS = {
     '20261031_114023PA310972 isopod.tif': [WIKI_WOODLOUSE],
     '20261031_114442PA311051 jumping spider.tif': [WIKI_BARK_JUMPER],
     '20261031_114445PA311053 jumping spider.tif': [WIKI_BARK_JUMPER],
+    '22112026_111324PB220309 garden macrofly 17stacked.jpg': [WIKI_LUCILIA],
     # Grey-headed flying fox: every photo in the Tarban Creek section
     'bats at tarban creek/PA040150.JPG': [WIKI_FLYING_FOX],
     'bats at tarban creek/PA040164.JPG': [WIKI_FLYING_FOX],
@@ -1694,7 +1703,7 @@ TITLE_RULES = [
     ("Springtail", ["nature/bugs/other"]),
     ("Cockroach", ["nature/bugs/other"]), ("Millipede", ["nature/bugs/other"]),
     ("Grub", ["nature/bugs/other"]), ("Snail", ["nature/bugs/other"]),
-    ("Fly on", ["nature/bugs/other"]), ("Cicada", ["nature/bugs/other"]),
+    ("Fly on", ["nature/bugs/other"]), ("Bottle Fly", ["nature/bugs/other"]), ("Cicada", ["nature/bugs/other"]),
     ("Insect Eggs", ["nature/bugs/other"]), ("In the Leaves", ["nature/bugs/other"]),
     ("Whelk", ["nature/bugs/other"]), ("Barnacles", ["nature/bugs/other"]),
     ("Bin Chicken", ["nature/animals/birds"]), ("Dinosaur", ["nature/animals/birds"]),

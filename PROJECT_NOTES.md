@@ -41,6 +41,17 @@ that read from the photographer's local Camera Roll.
     date labels only where they fit, newest first; dots are centred with a
     transform and have a tooltip with date and count.
 
+- **22 Nov garden macro (2026-11-28, local session, pushed)**: Zerene JPG
+  stacks paired with single-frame TIFFs via `SOURCE_MAP`, default Garden.
+  Spider Nursery (silk nest in a leaf fold, 16 stack; crop left 2%, top 1.5%)
+  and Green Bottle Fly (17 stack, new `WIKI_LUCILIA` link and "Bottle Fly"
+  `TITLE_RULES` entry; crop left 11%, bottom 9%), each with its Example Slice.
+  **Held back, waiting on the photographer**: `22112026_111230PB220241 garden
+  macrofly 15stacked.jpg` (+ its `garden macro.tif` slice), the wider fly
+  shot. Its left-edge smear reaches ~14% in, right up to the stem, over the
+  ask-first limit. Planned title "Green Bottle Fly" (rename the 17 stack to
+  "Green Bottle Fly II" or "Close Up" then, re-bordering its medium).
+  Titles are Claude's suggestions.
 - **Biota Studio batch (31 Oct 2026, local session, pushed)**: 21 files, 15
   photos, in a new `Biota Studio` collection (`BIOTA_STUDIO` set), with place
   key `biota` (450 Elizabeth St, Surry Hills, from OSM). Tags via new
