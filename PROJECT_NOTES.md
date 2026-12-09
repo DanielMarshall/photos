@@ -44,7 +44,7 @@ that read from the photographer's local Camera Roll.
 - **6 Dec mud wasp nest (2026-12-09, local session, pushed)**: "Wasp's
   Larder" (95 stack, Zerene JPG + single-frame TIFF via `SOURCE_MAP`, default
   Garden): a mud nest broken open, packed with paralysed jumping spiders, the
-  wasp's egg in shadow at top left. Links: Mud dauber + Jumping spider. New
+  wasp's egg in shadow at top left. Spiders are probably bark jumpers (Servaea sp., Claude's ID from the scales and abdomen pattern, not confirmed). Links: Mud dauber, Jumping spider, Servaea incana. New
   `TITLE_RULES` entry tags it both Wasps and Spiders. Tripod, edges clean, no
   crop. Also exported (watermarked, full res, no border) as `51 Wasp's
   Larder.jpg` in `Pictures\Photo hearts (watermarked)`. Praying mantis stacks

@@ -1009,7 +1009,7 @@ TITLES = {
     '22112026_111324PB220309 garden macrofly 17stacked.jpg': ('Green Bottle Fly II', 'Closer in: the metallic green and copper sheen, the bristles and the big red eyes. 17-photo stack, combined in Zerene Stacker.'),
     '22112026_111324PB220309 garden macro.tif': ('Green Bottle Fly II: Example Slice', 'Sample stack slice'),
     # 6 Dec: mud wasp nest (Zerene)
-    '06122026_180517PC060164 wasp nest spider 95stacked.jpg': ("Wasp's Larder", "A mud wasp's nest with its side broken open, packed with jumping spiders the wasp paralysed and stored as live food for its larva. The wasp's egg is hidden in the shadow at the top left. 95-photo stack, combined in Zerene Stacker."),
+    '06122026_180517PC060164 wasp nest spider 95stacked.jpg': ("Wasp's Larder", "A mud wasp's nest with its side broken open, packed with jumping spiders (probably bark jumping spiders, Servaea sp.) the wasp paralysed and stored as live food for its larva. The wasp's egg is hidden in the shadow at the top left. 95-photo stack, combined in Zerene Stacker."),
     '06122026_180517PC060164 wasp nest spider.tif': ("Wasp's Larder: Example Slice", 'Sample stack slice'),
     # Tarban Creek flying foxes, 4 Oct
     "bats at tarban creek/PA040150.JPG": ("Wrapped Up", ""),
@@ -1563,7 +1563,7 @@ WIKI_LINKS = {
     '20261031_114445PA311053 jumping spider.tif': [WIKI_BARK_JUMPER],
     '22112026_111230PB220241 garden macrofly 15stacked.jpg': [WIKI_LUCILIA],
     '22112026_111324PB220309 garden macrofly 17stacked.jpg': [WIKI_LUCILIA],
-    '06122026_180517PC060164 wasp nest spider 95stacked.jpg': [WIKI_MUD_DAUBER, WIKI_JUMPING],
+    '06122026_180517PC060164 wasp nest spider 95stacked.jpg': [WIKI_MUD_DAUBER, WIKI_JUMPING, WIKI_BARK_JUMPER],
     # Grey-headed flying fox: every photo in the Tarban Creek section
     'bats at tarban creek/PA040150.JPG': [WIKI_FLYING_FOX],
     'bats at tarban creek/PA040164.JPG': [WIKI_FLYING_FOX],

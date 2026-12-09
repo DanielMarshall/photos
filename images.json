@@ -21467,7 +21467,7 @@
     "original_filename": "06122026_180517PC060164 wasp nest spider 95stacked.jpg",
     "caption": "06122026 180517PC060164 wasp nest spider 95stacked",
     "title": "Wasp's Larder",
-    "description": "A mud wasp's nest with its side broken open, packed with jumping spiders the wasp paralysed and stored as live food for its larva. The wasp's egg is hidden in the shadow at the top left. 95-photo stack, combined in Zerene Stacker.",
+    "description": "A mud wasp's nest with its side broken open, packed with jumping spiders (probably bark jumping spiders, Servaea sp.) the wasp paralysed and stored as live food for its larva. The wasp's egg is hidden in the shadow at the top left. 95-photo stack, combined in Zerene Stacker.",
     "category": "Gladesville",
     "subcategory": "Garden",
     "location": "Home",
@@ -21503,6 +21503,10 @@
       {
         "label": "Jumping spider",
         "url": "https://en.wikipedia.org/wiki/Jumping_spider"
+      },
+      {
+        "label": "Bark jumping spider (Servaea incana)",
+        "url": "https://en.wikipedia.org/wiki/Servaea_incana"
       }
     ],
     "samples": [
