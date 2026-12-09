@@ -21301,13 +21301,93 @@
     "sample_of": "22112026_110816PB220020 garden macrospider nest 16stacked.jpg"
   },
   {
+    "thumb": "images/thumbs/22112026-111230pb220241-garden-macrofly-15stacked.jpg",
+    "medium": "images/medium/22112026-111230pb220241-garden-macrofly-15stacked.jpg",
+    "full": "images/full/22112026-111230pb220241-garden-macrofly-15stacked.jpg",
+    "original_filename": "22112026_111230PB220241 garden macrofly 15stacked.jpg",
+    "caption": "22112026 111230PB220241 garden macrofly 15stacked",
+    "title": "Green Bottle Fly",
+    "description": "A metallic green bottle fly hanging under a flower bud, strands of spider silk around it. 15-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:11:22 11:12:30"
+    },
+    "size": [
+      4458,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.029669260700389104,
+      0.943778801843318,
+      0.8686770428015564
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "links": [
+      {
+        "label": "Green bottle fly (Lucilia)",
+        "url": "https://en.wikipedia.org/wiki/Lucilia_(fly)"
+      }
+    ],
+    "samples": [
+      "22112026_111230PB220241 garden macro.tif"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/22112026-111230pb220241-garden-macro.jpg",
+    "medium": "images/medium/22112026-111230pb220241-garden-macro.jpg",
+    "full": "images/full/22112026-111230pb220241-garden-macro.jpg",
+    "original_filename": "22112026_111230PB220241 garden macro.tif",
+    "caption": "22112026 111230PB220241 garden macro.tif",
+    "title": "Green Bottle Fly: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:11:22 11:12:30"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "sample_of": "22112026_111230PB220241 garden macrofly 15stacked.jpg"
+  },
+  {
     "thumb": "images/thumbs/22112026-111324pb220309-garden-macrofly-17stacked.jpg",
     "medium": "images/medium/22112026-111324pb220309-garden-macrofly-17stacked.jpg",
     "full": "images/full/22112026-111324pb220309-garden-macrofly-17stacked.jpg",
     "original_filename": "22112026_111324PB220309 garden macrofly 17stacked.jpg",
     "caption": "22112026 111324PB220309 garden macrofly 17stacked",
-    "title": "Green Bottle Fly",
-    "description": "A metallic green bottle fly hanging under a flower bud, strands of spider silk around it. 17-photo stack, combined in Zerene Stacker.",
+    "title": "Green Bottle Fly II",
+    "description": "Closer in: the metallic green and copper sheen, the bristles and the big red eyes. 17-photo stack, combined in Zerene Stacker.",
     "category": "Gladesville",
     "subcategory": "Garden",
     "location": "Home",
@@ -21350,7 +21430,7 @@
     "full": "images/full/22112026-111324pb220309-garden-macro.jpg",
     "original_filename": "22112026_111324PB220309 garden macro.tif",
     "caption": "22112026 111324PB220309 garden macro.tif",
-    "title": "Green Bottle Fly: Example Slice",
+    "title": "Green Bottle Fly II: Example Slice",
     "description": "Sample stack slice",
     "category": "Gladesville",
     "subcategory": "Garden",

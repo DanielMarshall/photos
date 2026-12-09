@@ -44,13 +44,13 @@ that read from the photographer's local Camera Roll.
 - **22 Nov garden macro (2026-11-28, local session, pushed)**: Zerene JPG
   stacks paired with single-frame TIFFs via `SOURCE_MAP`, default Garden.
   Spider Nursery (silk nest in a leaf fold, 16 stack; crop left 2%, top 1.5%)
-  and Green Bottle Fly (17 stack, new `WIKI_LUCILIA` link and "Bottle Fly"
+  and Green Bottle Fly II (17 stack, new `WIKI_LUCILIA` link and "Bottle Fly"
   `TITLE_RULES` entry; crop left 11%, bottom 9%), each with its Example Slice.
-  **Held back, waiting on the photographer**: `22112026_111230PB220241 garden
-  macrofly 15stacked.jpg` (+ its `garden macro.tif` slice), the wider fly
-  shot. Its left-edge smear reaches ~14% in, right up to the stem, over the
-  ask-first limit. Planned title "Green Bottle Fly" (rename the 17 stack to
-  "Green Bottle Fly II" or "Close Up" then, re-bordering its medium).
+  Then (2026-12-09) the wider fly, `22112026_111230PB220241 garden macrofly
+  15stacked.jpg` + slice, added as "Green Bottle Fly": its left smear reached
+  ~14% in, and the photographer chose the full 14% left crop (trims the stem
+  slightly). The 17 stack was renamed "Green Bottle Fly II" (mediums of it and
+  its slice regenerated and re-bordered).
   Titles are Claude's suggestions.
 - **Biota Studio batch (31 Oct 2026, local session, pushed)**: 21 files, 15
   photos, in a new `Biota Studio` collection (`BIOTA_STUDIO` set), with place

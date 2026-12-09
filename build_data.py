@@ -113,6 +113,7 @@ SOURCE_MAP['26102026_175345PA260223 huntsman 92stacked.jpg'] = os.path.join(EXPO
 SOURCE_MAP['26102026_175834PA260330 huntsman 72stacked.jpg'] = os.path.join(EXPORTS, '26102026_175834PA260330 huntsman.tif')
 SOURCE_MAP['26102026_180834PA260530 huntsman 95stack.jpg'] = os.path.join(EXPORTS, '26102026_180834PA260530 huntsman.tif')
 SOURCE_MAP['22112026_110816PB220020 garden macrospider nest 16stacked.jpg'] = os.path.join(EXPORTS, '22112026_110816PB220020 garden macro.tif')
+SOURCE_MAP['22112026_111230PB220241 garden macrofly 15stacked.jpg'] = os.path.join(EXPORTS, '22112026_111230PB220241 garden macro.tif')
 SOURCE_MAP['22112026_111324PB220309 garden macrofly 17stacked.jpg'] = os.path.join(EXPORTS, '22112026_111324PB220309 garden macro.tif')
 SOURCE_MAP['20261031_104244PA310211 scorpion 32stacked.jpg'] = os.path.join(EXPORTS, '20261031_104244PA310211.tif')
 SOURCE_MAP['20261031_104321PA310283 scorpion 18stacked.jpg'] = os.path.join(EXPORTS, '20261031_104321PA310283 scorpion.tif')
@@ -1002,8 +1003,10 @@ TITLES = {
     # 22 Nov: garden macro (Zerene)
     '22112026_110816PB220020 garden macrospider nest 16stacked.jpg': ('Spider Nursery', "A spider's silk nest tucked into the fold of a chewed leaf, dotted with small holes, likely where the spiderlings made their way out. 16-photo stack, combined in Zerene Stacker."),
     '22112026_110816PB220020 garden macro.tif': ('Spider Nursery: Example Slice', 'Sample stack slice'),
-    '22112026_111324PB220309 garden macrofly 17stacked.jpg': ('Green Bottle Fly', 'A metallic green bottle fly hanging under a flower bud, strands of spider silk around it. 17-photo stack, combined in Zerene Stacker.'),
-    '22112026_111324PB220309 garden macro.tif': ('Green Bottle Fly: Example Slice', 'Sample stack slice'),
+    '22112026_111230PB220241 garden macrofly 15stacked.jpg': ('Green Bottle Fly', 'A metallic green bottle fly hanging under a flower bud, strands of spider silk around it. 15-photo stack, combined in Zerene Stacker.'),
+    '22112026_111230PB220241 garden macro.tif': ('Green Bottle Fly: Example Slice', 'Sample stack slice'),
+    '22112026_111324PB220309 garden macrofly 17stacked.jpg': ('Green Bottle Fly II', 'Closer in: the metallic green and copper sheen, the bristles and the big red eyes. 17-photo stack, combined in Zerene Stacker.'),
+    '22112026_111324PB220309 garden macro.tif': ('Green Bottle Fly II: Example Slice', 'Sample stack slice'),
     # Tarban Creek flying foxes, 4 Oct
     "bats at tarban creek/PA040150.JPG": ("Wrapped Up", ""),
     "bats at tarban creek/PA040164.JPG": ("Grey-headed Flying Fox", ""),
@@ -1553,6 +1556,7 @@ WIKI_LINKS = {
     '20261031_114023PA310972 isopod.tif': [WIKI_WOODLOUSE],
     '20261031_114442PA311051 jumping spider.tif': [WIKI_BARK_JUMPER],
     '20261031_114445PA311053 jumping spider.tif': [WIKI_BARK_JUMPER],
+    '22112026_111230PB220241 garden macrofly 15stacked.jpg': [WIKI_LUCILIA],
     '22112026_111324PB220309 garden macrofly 17stacked.jpg': [WIKI_LUCILIA],
     # Grey-headed flying fox: every photo in the Tarban Creek section
     'bats at tarban creek/PA040150.JPG': [WIKI_FLYING_FOX],
