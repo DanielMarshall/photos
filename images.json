@@ -21459,5 +21459,91 @@
       "nature/bugs/other"
     ],
     "sample_of": "22112026_111324PB220309 garden macrofly 17stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/06122026-180517pc060164-wasp-nest-spider-95stacked.jpg",
+    "medium": "images/medium/06122026-180517pc060164-wasp-nest-spider-95stacked.jpg",
+    "full": "images/full/06122026-180517pc060164-wasp-nest-spider-95stacked.jpg",
+    "original_filename": "06122026_180517PC060164 wasp nest spider 95stacked.jpg",
+    "caption": "06122026 180517PC060164 wasp nest spider 95stacked",
+    "title": "Wasp's Larder",
+    "description": "A mud wasp's nest with its side broken open, packed with jumping spiders the wasp paralysed and stored as live food for its larva. The wasp's egg is hidden in the shadow at the top left. 95-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:06 18:05:17"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/wasps",
+      "nature/bugs/spiders"
+    ],
+    "links": [
+      {
+        "label": "Mud dauber wasp",
+        "url": "https://en.wikipedia.org/wiki/Mud_dauber"
+      },
+      {
+        "label": "Jumping spider",
+        "url": "https://en.wikipedia.org/wiki/Jumping_spider"
+      }
+    ],
+    "samples": [
+      "06122026_180517PC060164 wasp nest spider.tif"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/06122026-180517pc060164-wasp-nest-spider.jpg",
+    "medium": "images/medium/06122026-180517pc060164-wasp-nest-spider.jpg",
+    "full": "images/full/06122026-180517pc060164-wasp-nest-spider.jpg",
+    "original_filename": "06122026_180517PC060164 wasp nest spider.tif",
+    "caption": "06122026 180517PC060164 wasp nest spider.tif",
+    "title": "Wasp's Larder: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:06 18:05:17"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/wasps",
+      "nature/bugs/spiders"
+    ],
+    "sample_of": "06122026_180517PC060164 wasp nest spider 95stacked.jpg"
   }
 ]

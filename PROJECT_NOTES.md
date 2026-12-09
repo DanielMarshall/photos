@@ -41,6 +41,14 @@ that read from the photographer's local Camera Roll.
     date labels only where they fit, newest first; dots are centred with a
     transform and have a tooltip with date and count.
 
+- **6 Dec mud wasp nest (2026-12-09, local session, pushed)**: "Wasp's
+  Larder" (95 stack, Zerene JPG + single-frame TIFF via `SOURCE_MAP`, default
+  Garden): a mud nest broken open, packed with paralysed jumping spiders, the
+  wasp's egg in shadow at top left. Links: Mud dauber + Jumping spider. New
+  `TITLE_RULES` entry tags it both Wasps and Spiders. Tripod, edges clean, no
+  crop. Also exported (watermarked, full res, no border) as `51 Wasp's
+  Larder.jpg` in `Pictures\Photo hearts (watermarked)`. Praying mantis stacks
+  are coming next.
 - **22 Nov garden macro (2026-11-28, local session, pushed)**: Zerene JPG
   stacks paired with single-frame TIFFs via `SOURCE_MAP`, default Garden.
   Spider Nursery (silk nest in a leaf fold, 16 stack; crop left 2%, top 1.5%)

@@ -114,6 +114,7 @@ SOURCE_MAP['26102026_175834PA260330 huntsman 72stacked.jpg'] = os.path.join(EXPO
 SOURCE_MAP['26102026_180834PA260530 huntsman 95stack.jpg'] = os.path.join(EXPORTS, '26102026_180834PA260530 huntsman.tif')
 SOURCE_MAP['22112026_110816PB220020 garden macrospider nest 16stacked.jpg'] = os.path.join(EXPORTS, '22112026_110816PB220020 garden macro.tif')
 SOURCE_MAP['22112026_111230PB220241 garden macrofly 15stacked.jpg'] = os.path.join(EXPORTS, '22112026_111230PB220241 garden macro.tif')
+SOURCE_MAP['06122026_180517PC060164 wasp nest spider 95stacked.jpg'] = os.path.join(EXPORTS, '06122026_180517PC060164 wasp nest spider.tif')
 SOURCE_MAP['22112026_111324PB220309 garden macrofly 17stacked.jpg'] = os.path.join(EXPORTS, '22112026_111324PB220309 garden macro.tif')
 SOURCE_MAP['20261031_104244PA310211 scorpion 32stacked.jpg'] = os.path.join(EXPORTS, '20261031_104244PA310211.tif')
 SOURCE_MAP['20261031_104321PA310283 scorpion 18stacked.jpg'] = os.path.join(EXPORTS, '20261031_104321PA310283 scorpion.tif')
@@ -1007,6 +1008,9 @@ TITLES = {
     '22112026_111230PB220241 garden macro.tif': ('Green Bottle Fly: Example Slice', 'Sample stack slice'),
     '22112026_111324PB220309 garden macrofly 17stacked.jpg': ('Green Bottle Fly II', 'Closer in: the metallic green and copper sheen, the bristles and the big red eyes. 17-photo stack, combined in Zerene Stacker.'),
     '22112026_111324PB220309 garden macro.tif': ('Green Bottle Fly II: Example Slice', 'Sample stack slice'),
+    # 6 Dec: mud wasp nest (Zerene)
+    '06122026_180517PC060164 wasp nest spider 95stacked.jpg': ("Wasp's Larder", "A mud wasp's nest with its side broken open, packed with jumping spiders the wasp paralysed and stored as live food for its larva. The wasp's egg is hidden in the shadow at the top left. 95-photo stack, combined in Zerene Stacker."),
+    '06122026_180517PC060164 wasp nest spider.tif': ("Wasp's Larder: Example Slice", 'Sample stack slice'),
     # Tarban Creek flying foxes, 4 Oct
     "bats at tarban creek/PA040150.JPG": ("Wrapped Up", ""),
     "bats at tarban creek/PA040164.JPG": ("Grey-headed Flying Fox", ""),
@@ -1346,6 +1350,7 @@ WIKI_CITRUS = ('Citrus', 'https://en.wikipedia.org/wiki/Citrus')
 WIKI_THYNNID = ('Flower wasps (Thynnidae)', 'https://en.wikipedia.org/wiki/Thynnidae')
 WIKI_YELLOW_ADMIRAL = ('Yellow admiral (Vanessa itea)', 'https://en.wikipedia.org/wiki/Yellow_admiral')
 WIKI_HUNTSMAN = ('Huntsman spider (Sparassidae)', 'https://en.wikipedia.org/wiki/Huntsman_spider')
+WIKI_MUD_DAUBER = ('Mud dauber wasp', 'https://en.wikipedia.org/wiki/Mud_dauber')
 WIKI_LUCILIA = ('Green bottle fly (Lucilia)', 'https://en.wikipedia.org/wiki/Lucilia_(fly)')
 WIKI_HORMURUS = ('Rainforest scorpions (Hormurus)', 'https://en.wikipedia.org/wiki/Hormurus')
 WIKI_PANDERCETES = ('Lichen huntsman (Pandercetes)', 'https://en.wikipedia.org/wiki/Pandercetes')
@@ -1558,6 +1563,7 @@ WIKI_LINKS = {
     '20261031_114445PA311053 jumping spider.tif': [WIKI_BARK_JUMPER],
     '22112026_111230PB220241 garden macrofly 15stacked.jpg': [WIKI_LUCILIA],
     '22112026_111324PB220309 garden macrofly 17stacked.jpg': [WIKI_LUCILIA],
+    '06122026_180517PC060164 wasp nest spider 95stacked.jpg': [WIKI_MUD_DAUBER, WIKI_JUMPING],
     # Grey-headed flying fox: every photo in the Tarban Creek section
     'bats at tarban creek/PA040150.JPG': [WIKI_FLYING_FOX],
     'bats at tarban creek/PA040164.JPG': [WIKI_FLYING_FOX],
@@ -1695,6 +1701,7 @@ COLLECTION_TAGS = {
 # (e.g. "Flower Wasp" before "Flower", "Spider" before "Web").
 TITLE_RULES = [
     ("Bee on Orange Blossom", ["nature/bugs/wasps", "nature/flowers"]),
+    ("Wasp's Larder", ["nature/bugs/wasps", "nature/bugs/spiders"]),
     ("Wasp", ["nature/bugs/wasps"]),
     ("Ladybird", ["nature/bugs/beetles"]), ("Beetle", ["nature/bugs/beetles"]),
     ("Butterfly", ["nature/bugs/butterflies"]), ("Yellow Admiral", ["nature/bugs/butterflies"]),
