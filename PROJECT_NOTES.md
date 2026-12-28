@@ -41,6 +41,25 @@ that read from the photographer's local Camera Roll.
     date labels only where they fit, newest first; dots are centred with a
     transform and have a tooltip with date and count.
 
+- **6 Dec mud wasp nest (2026-12-09, local session, pushed)**: "Wasp's
+  Larder" (95 stack, Zerene JPG + single-frame TIFF via `SOURCE_MAP`, default
+  Garden): a mud nest broken open, packed with paralysed jumping spiders, the
+  wasp's egg in shadow at top left. Spiders are probably bark jumpers (Servaea sp., Claude's ID from the scales and abdomen pattern, not confirmed). Links: Mud dauber, Jumping spider, Servaea incana. New
+  `TITLE_RULES` entry tags it both Wasps and Spiders. Tripod, edges clean, no
+  crop. Also exported (watermarked, full res, no border) as `51 Wasp's
+  Larder.jpg` in `Pictures\Photo hearts (watermarked)`. Praying mantis stacks
+  are coming next.
+- **22 Nov garden macro (2026-11-28, local session, pushed)**: Zerene JPG
+  stacks paired with single-frame TIFFs via `SOURCE_MAP`, default Garden.
+  Spider Nursery (silk nest in a leaf fold, 16 stack; crop left 2%, top 1.5%)
+  and Green Bottle Fly II (17 stack, new `WIKI_LUCILIA` link and "Bottle Fly"
+  `TITLE_RULES` entry; crop left 11%, bottom 9%), each with its Example Slice.
+  Then (2026-12-09) the wider fly, `22112026_111230PB220241 garden macrofly
+  15stacked.jpg` + slice, added as "Green Bottle Fly": its left smear reached
+  ~14% in, and the photographer chose the full 14% left crop (trims the stem
+  slightly). The 17 stack was renamed "Green Bottle Fly II" (mediums of it and
+  its slice regenerated and re-bordered).
+  Titles are Claude's suggestions.
 - **Biota Studio batch (31 Oct 2026, local session, pushed)**: 21 files, 15
   photos, in a new `Biota Studio` collection (`BIOTA_STUDIO` set), with place
   key `biota` (450 Elizabeth St, Surry Hills, from OSM). Tags via new
