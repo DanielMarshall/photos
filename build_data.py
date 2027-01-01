@@ -9,6 +9,7 @@ EXPORTS = "C:/Users/dashi/Pictures/Camera Roll/exports"
 CAMROLL = "C:/Users/dashi/Pictures/Camera Roll"
 SAVED = "C:/Users/dashi/Pictures/Saved Pictures"
 PHOTOS = "C:/Users/dashi/photos"
+DPHOTOS = "D:/photos"
 
 # stack-composite -> resolved source file (for camera settings only)
 SOURCE_MAP = {
@@ -115,6 +116,23 @@ SOURCE_MAP['26102026_180834PA260530 huntsman 95stack.jpg'] = os.path.join(EXPORT
 SOURCE_MAP['22112026_110816PB220020 garden macrospider nest 16stacked.jpg'] = os.path.join(EXPORTS, '22112026_110816PB220020 garden macro.tif')
 SOURCE_MAP['22112026_111230PB220241 garden macrofly 15stacked.jpg'] = os.path.join(EXPORTS, '22112026_111230PB220241 garden macro.tif')
 SOURCE_MAP['06122026_180517PC060164 wasp nest spider 95stacked.jpg'] = os.path.join(EXPORTS, '06122026_180517PC060164 wasp nest spider.tif')
+SOURCE_MAP['08122026_182323PC080061 mantis 70stacked.jpg'] = os.path.join(EXPORTS, '08122026_182323PC080061 mantis.tif')
+SOURCE_MAP['08122026_194319PC081470 mantis 99stacked.jpg'] = os.path.join(EXPORTS, '08122026_194319PC081470 mantis.tif')
+# 31 Dec: the single-frame export JPGs carry no EXIF, so both the stack and its
+# slice read settings from the raw (D:\photos, where Dec raws now live). The
+# pairs are in SAMPLE_EXTRA, since the source here isn't the slice.
+SOURCE_MAP['31122026_175006PC310265 garden macrospider eating beetle 11stacked.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310265.ORF')
+SOURCE_MAP['31122026_175006PC310265 garden macro.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310265.ORF')
+SOURCE_MAP['31122026_175032PC310297 garden macro spider eating beetle 11stacked.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310297.ORF')
+SOURCE_MAP['31122026_175032PC310297 garden macro.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310297.ORF')
+SOURCE_MAP['31122026_175658PC310338 garden macr jumping spider 5stacked.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310338.ORF')
+SOURCE_MAP['31122026_175658PC310338 garden macro.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310338.ORF')
+SOURCE_MAP['31122026_175719PC310363 garden macro jumping spider 14stacked.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310363.ORF')
+SOURCE_MAP['31122026_175719PC310363 garden macro.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310363.ORF')
+SOURCE_MAP['31122026_180447PC310506 garden macro egg sack 25stacked.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310506.ORF')
+SOURCE_MAP['31122026_180447PC310506 garden macro.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310506.ORF')
+SOURCE_MAP['31122026_180919PC310760 garden macro egg sack 74stacked.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310760.ORF')
+SOURCE_MAP['31122026_180919PC310760 garden macro.jpg'] = os.path.join(DPHOTOS, '2026_12_31', 'PC310760.ORF')
 SOURCE_MAP['22112026_111324PB220309 garden macrofly 17stacked.jpg'] = os.path.join(EXPORTS, '22112026_111324PB220309 garden macro.tif')
 SOURCE_MAP['20261031_104244PA310211 scorpion 32stacked.jpg'] = os.path.join(EXPORTS, '20261031_104244PA310211.tif')
 SOURCE_MAP['20261031_104321PA310283 scorpion 18stacked.jpg'] = os.path.join(EXPORTS, '20261031_104321PA310283 scorpion.tif')
@@ -1011,6 +1029,24 @@ TITLES = {
     # 6 Dec: mud wasp nest (Zerene)
     '06122026_180517PC060164 wasp nest spider 95stacked.jpg': ("Wasp's Larder", "A mud wasp's nest with its side broken open, packed with jumping spiders (probably bark jumping spiders, Servaea sp.) the wasp paralysed and stored as live food for its larva. The wasp's egg is hidden in the shadow at the top left. 95-photo stack, combined in Zerene Stacker."),
     '06122026_180517PC060164 wasp nest spider.tif': ("Wasp's Larder: Example Slice", 'Sample stack slice'),
+    # 8 Dec: praying mantis (Zerene)
+    '08122026_182323PC080061 mantis 70stacked.jpg': ('Mantis Silhouette', 'A praying mantis in silhouette on a twig, its head and folded front legs dark against a grey-green background, one antenna trailing down. 70-photo stack, combined in Zerene Stacker.'),
+    '08122026_182323PC080061 mantis.tif': ('Mantis Silhouette: Example Slice', 'Sample stack slice'),
+    '08122026_194319PC081470 mantis 99stacked.jpg': ('Mantis Face', 'Face to face with a praying mantis: the two big compound eyes, the three small simple eyes between the antennae, and the mouthparts below. 99-photo stack, combined in Zerene Stacker.'),
+    '08122026_194319PC081470 mantis.tif': ('Mantis Face: Example Slice', 'Sample stack slice'),
+    # 31 Dec: garden macro (Zerene)
+    '31122026_175006PC310265 garden macrospider eating beetle 11stacked.jpg': ('Spider and Beetle', 'A spider hanging under a green ledge with a large beetle it has wrapped in silk. 11-photo stack, combined in Zerene Stacker.'),
+    '31122026_175006PC310265 garden macro.jpg': ('Spider and Beetle: Example Slice', 'Sample stack slice'),
+    '31122026_175032PC310297 garden macro spider eating beetle 11stacked.jpg': ('Spider and Beetle II', 'The same spider from the front, holding its silk-wrapped beetle. 11-photo stack, combined in Zerene Stacker.'),
+    '31122026_175032PC310297 garden macro.jpg': ('Spider and Beetle II: Example Slice', 'Sample stack slice'),
+    '31122026_175658PC310338 garden macr jumping spider 5stacked.jpg': ('Jumping Spider on a Leaf', 'A small, pale jumping spider on the edge of a leaf, with a pink flower blurred behind. 5-photo stack, combined in Zerene Stacker.'),
+    '31122026_175658PC310338 garden macro.jpg': ('Jumping Spider on a Leaf: Example Slice', 'Sample stack slice'),
+    '31122026_175719PC310363 garden macro jumping spider 14stacked.jpg': ('Jumping Spider on a Leaf II', 'The same jumping spider facing the camera, its big front eyes and striped abdomen in view. 14-photo stack, combined in Zerene Stacker.'),
+    '31122026_175719PC310363 garden macro.jpg': ('Jumping Spider on a Leaf II: Example Slice', 'Sample stack slice'),
+    '31122026_180447PC310506 garden macro egg sack 25stacked.jpg': ('Hanging Egg Sac', 'A round spider egg sac hanging on a silk stalk from the underside of a leaf. 25-photo stack, combined in Zerene Stacker.'),
+    '31122026_180447PC310506 garden macro.jpg': ('Hanging Egg Sac: Example Slice', 'Sample stack slice'),
+    '31122026_180919PC310760 garden macro egg sack 74stacked.jpg': ('Hanging Egg Sac II', 'Closer in on the hanging egg sac: pale silk dotted with brown, wiry threads. 74-photo stack, combined in Zerene Stacker.'),
+    '31122026_180919PC310760 garden macro.jpg': ('Hanging Egg Sac II: Example Slice', 'Sample stack slice'),
     # Tarban Creek flying foxes, 4 Oct
     "bats at tarban creek/PA040150.JPG": ("Wrapped Up", ""),
     "bats at tarban creek/PA040164.JPG": ("Grey-headed Flying Fox", ""),
@@ -1351,6 +1387,7 @@ WIKI_THYNNID = ('Flower wasps (Thynnidae)', 'https://en.wikipedia.org/wiki/Thynn
 WIKI_YELLOW_ADMIRAL = ('Yellow admiral (Vanessa itea)', 'https://en.wikipedia.org/wiki/Yellow_admiral')
 WIKI_HUNTSMAN = ('Huntsman spider (Sparassidae)', 'https://en.wikipedia.org/wiki/Huntsman_spider')
 WIKI_MUD_DAUBER = ('Mud dauber wasp', 'https://en.wikipedia.org/wiki/Mud_dauber')
+WIKI_MANTIS = ('Mantis', 'https://en.wikipedia.org/wiki/Mantis')
 WIKI_LUCILIA = ('Green bottle fly (Lucilia)', 'https://en.wikipedia.org/wiki/Lucilia_(fly)')
 WIKI_HORMURUS = ('Rainforest scorpions (Hormurus)', 'https://en.wikipedia.org/wiki/Hormurus')
 WIKI_PANDERCETES = ('Lichen huntsman (Pandercetes)', 'https://en.wikipedia.org/wiki/Pandercetes')
@@ -1564,6 +1601,10 @@ WIKI_LINKS = {
     '22112026_111230PB220241 garden macrofly 15stacked.jpg': [WIKI_LUCILIA],
     '22112026_111324PB220309 garden macrofly 17stacked.jpg': [WIKI_LUCILIA],
     '06122026_180517PC060164 wasp nest spider 95stacked.jpg': [WIKI_MUD_DAUBER, WIKI_JUMPING, WIKI_BARK_JUMPER],
+    '08122026_182323PC080061 mantis 70stacked.jpg': [WIKI_MANTIS],
+    '08122026_194319PC081470 mantis 99stacked.jpg': [WIKI_MANTIS],
+    '31122026_175658PC310338 garden macr jumping spider 5stacked.jpg': [WIKI_JUMPING],
+    '31122026_175719PC310363 garden macro jumping spider 14stacked.jpg': [WIKI_JUMPING],
     # Grey-headed flying fox: every photo in the Tarban Creek section
     'bats at tarban creek/PA040150.JPG': [WIKI_FLYING_FOX],
     'bats at tarban creek/PA040164.JPG': [WIKI_FLYING_FOX],
@@ -1602,6 +1643,13 @@ SAMPLE_EXTRA = {
     "Grub Stack PMax.jpg": "Grub Single Sample.jpg",
     # Helicon TIFF keeps its own EXIF, so no SOURCE_MAP entry to pair through
     "2026-10-05 14-02-40 (B,R4,S2) 10stacked.tif": "20261005_122952PA050032_01 - baby spiders.jpg",
+    # 31 Dec: SOURCE_MAP points at the raws, so pair the slices here
+    '31122026_175006PC310265 garden macrospider eating beetle 11stacked.jpg': '31122026_175006PC310265 garden macro.jpg',
+    '31122026_175032PC310297 garden macro spider eating beetle 11stacked.jpg': '31122026_175032PC310297 garden macro.jpg',
+    '31122026_175658PC310338 garden macr jumping spider 5stacked.jpg': '31122026_175658PC310338 garden macro.jpg',
+    '31122026_175719PC310363 garden macro jumping spider 14stacked.jpg': '31122026_175719PC310363 garden macro.jpg',
+    '31122026_180447PC310506 garden macro egg sack 25stacked.jpg': '31122026_180447PC310506 garden macro.jpg',
+    '31122026_180919PC310760 garden macro egg sack 74stacked.jpg': '31122026_180919PC310760 garden macro.jpg',
 }
 # A stack can have more than one example slice; these are the extras, shown
 # after the primary one above.
@@ -1702,6 +1750,7 @@ COLLECTION_TAGS = {
 TITLE_RULES = [
     ("Bee on Orange Blossom", ["nature/bugs/wasps", "nature/flowers"]),
     ("Wasp's Larder", ["nature/bugs/wasps", "nature/bugs/spiders"]),
+    ("Spider and Beetle", ["nature/bugs/spiders", "nature/bugs/beetles"]),
     ("Wasp", ["nature/bugs/wasps"]),
     ("Ladybird", ["nature/bugs/beetles"]), ("Beetle", ["nature/bugs/beetles"]),
     ("Butterfly", ["nature/bugs/butterflies"]), ("Yellow Admiral", ["nature/bugs/butterflies"]),
@@ -1710,7 +1759,7 @@ TITLE_RULES = [
     ("Huntsman", ["nature/bugs/spiders"]), ("Egg Sac", ["nature/bugs/spiders"]),
     ("Web in the", ["nature/bugs/spiders", "nature/landscapes"]),
     ("Web by the", ["nature/bugs/spiders", "nature/landscapes"]),
-    ("Scorpion", ["nature/bugs/other"]), ("Isopod", ["nature/bugs/other"]),
+    ("Mantis", ["nature/bugs/other"]), ("Scorpion", ["nature/bugs/other"]), ("Isopod", ["nature/bugs/other"]),
     ("Springtail", ["nature/bugs/other"]),
     ("Cockroach", ["nature/bugs/other"]), ("Millipede", ["nature/bugs/other"]),
     ("Grub", ["nature/bugs/other"]), ("Snail", ["nature/bugs/other"]),
