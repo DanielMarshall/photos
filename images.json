@@ -21549,5 +21549,625 @@
       "nature/bugs/spiders"
     ],
     "sample_of": "06122026_180517PC060164 wasp nest spider 95stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/08122026-182323pc080061-mantis-70stacked.jpg",
+    "medium": "images/medium/08122026-182323pc080061-mantis-70stacked.jpg",
+    "full": "images/full/08122026-182323pc080061-mantis-70stacked.jpg",
+    "original_filename": "08122026_182323PC080061 mantis 70stacked.jpg",
+    "caption": "08122026 182323PC080061 mantis 70stacked",
+    "title": "Mantis Silhouette",
+    "description": "A praying mantis in silhouette on a twig, its head and folded front legs dark against a grey-green background, one antenna trailing down. 70-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:08 18:23:23"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "links": [
+      {
+        "label": "Mantis",
+        "url": "https://en.wikipedia.org/wiki/Mantis"
+      }
+    ],
+    "samples": [
+      "08122026_182323PC080061 mantis.tif"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/08122026-182323pc080061-mantis.jpg",
+    "medium": "images/medium/08122026-182323pc080061-mantis.jpg",
+    "full": "images/full/08122026-182323pc080061-mantis.jpg",
+    "original_filename": "08122026_182323PC080061 mantis.tif",
+    "caption": "08122026 182323PC080061 mantis.tif",
+    "title": "Mantis Silhouette: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:08 18:23:23"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "sample_of": "08122026_182323PC080061 mantis 70stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/08122026-194319pc081470-mantis-99stacked.jpg",
+    "medium": "images/medium/08122026-194319pc081470-mantis-99stacked.jpg",
+    "full": "images/full/08122026-194319pc081470-mantis-99stacked.jpg",
+    "original_filename": "08122026_194319PC081470 mantis 99stacked.jpg",
+    "caption": "08122026 194319PC081470 mantis 99stacked",
+    "title": "Mantis Face",
+    "description": "Face to face with a praying mantis: the two big compound eyes, the three small simple eyes between the antennae, and the mouthparts below. 99-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/10",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "180mm",
+      "lens": "OM 90mm F3.5 + MC-20",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:08 19:43:19"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "links": [
+      {
+        "label": "Mantis",
+        "url": "https://en.wikipedia.org/wiki/Mantis"
+      }
+    ],
+    "samples": [
+      "08122026_194319PC081470 mantis.tif"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/08122026-194319pc081470-mantis.jpg",
+    "medium": "images/medium/08122026-194319pc081470-mantis.jpg",
+    "full": "images/full/08122026-194319pc081470-mantis.jpg",
+    "original_filename": "08122026_194319PC081470 mantis.tif",
+    "caption": "08122026 194319PC081470 mantis.tif",
+    "title": "Mantis Face: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/10",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "180mm",
+      "lens": "OM 90mm F3.5 + MC-20",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:08 19:43:19"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/other"
+    ],
+    "sample_of": "08122026_194319PC081470 mantis 99stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/31122026-175006pc310265-garden-macrospider-eating-beetle-11stacked.jpg",
+    "medium": "images/medium/31122026-175006pc310265-garden-macrospider-eating-beetle-11stacked.jpg",
+    "full": "images/full/31122026-175006pc310265-garden-macrospider-eating-beetle-11stacked.jpg",
+    "original_filename": "31122026_175006PC310265 garden macrospider eating beetle 11stacked.jpg",
+    "caption": "31122026 175006PC310265 garden macrospider eating beetle 11stacked",
+    "title": "Spider and Beetle",
+    "description": "A spider hanging under a green ledge with a large beetle it has wrapped in silk. 11-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:50:06"
+    },
+    "size": [
+      3888,
+      5184
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.037070524412296565,
+      0.026537216828478965,
+      0.9258589511754068,
+      0.883495145631068
+    ],
+    "tags": [
+      "nature/bugs/spiders",
+      "nature/bugs/beetles"
+    ],
+    "samples": [
+      "31122026_175006PC310265 garden macro.jpg"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/31122026-175006pc310265-garden-macro.jpg",
+    "medium": "images/medium/31122026-175006pc310265-garden-macro.jpg",
+    "full": "images/full/31122026-175006pc310265-garden-macro.jpg",
+    "original_filename": "31122026_175006PC310265 garden macro.jpg",
+    "caption": "31122026 175006PC310265 garden macro",
+    "title": "Spider and Beetle: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:50:06"
+    },
+    "size": [
+      3888,
+      5184
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.037070524412296565,
+      0.026537216828478965,
+      0.9258589511754068,
+      0.883495145631068
+    ],
+    "tags": [
+      "nature/bugs/spiders",
+      "nature/bugs/beetles"
+    ],
+    "sample_of": "31122026_175006PC310265 garden macrospider eating beetle 11stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/31122026-175032pc310297-garden-macro-spider-eating-beetle-11stacked.jpg",
+    "medium": "images/medium/31122026-175032pc310297-garden-macro-spider-eating-beetle-11stacked.jpg",
+    "full": "images/full/31122026-175032pc310297-garden-macro-spider-eating-beetle-11stacked.jpg",
+    "original_filename": "31122026_175032PC310297 garden macro spider eating beetle 11stacked.jpg",
+    "caption": "31122026 175032PC310297 garden macro spider eating beetle 11stacked",
+    "title": "Spider and Beetle II",
+    "description": "The same spider from the front, holding its silk-wrapped beetle. 11-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:50:32"
+    },
+    "size": [
+      5184,
+      3828
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.03423120089786756,
+      0.943778801843318,
+      0.8484848484848485
+    ],
+    "tags": [
+      "nature/bugs/spiders",
+      "nature/bugs/beetles"
+    ],
+    "samples": [
+      "31122026_175032PC310297 garden macro.jpg"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/31122026-175032pc310297-garden-macro.jpg",
+    "medium": "images/medium/31122026-175032pc310297-garden-macro.jpg",
+    "full": "images/full/31122026-175032pc310297-garden-macro.jpg",
+    "original_filename": "31122026_175032PC310297 garden macro.jpg",
+    "caption": "31122026 175032PC310297 garden macro",
+    "title": "Spider and Beetle II: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:50:32"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders",
+      "nature/bugs/beetles"
+    ],
+    "sample_of": "31122026_175032PC310297 garden macro spider eating beetle 11stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/31122026-175658pc310338-garden-macr-jumping-spider-5stacked.jpg",
+    "medium": "images/medium/31122026-175658pc310338-garden-macr-jumping-spider-5stacked.jpg",
+    "full": "images/full/31122026-175658pc310338-garden-macr-jumping-spider-5stacked.jpg",
+    "original_filename": "31122026_175658PC310338 garden macr jumping spider 5stacked.jpg",
+    "caption": "31122026 175658PC310338 garden macr jumping spider 5stacked",
+    "title": "Jumping Spider on a Leaf",
+    "description": "A small, pale jumping spider on the edge of a leaf, with a pink flower blurred behind. 5-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:56:58"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "links": [
+      {
+        "label": "Jumping spider",
+        "url": "https://en.wikipedia.org/wiki/Jumping_spider"
+      }
+    ],
+    "samples": [
+      "31122026_175658PC310338 garden macro.jpg"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/31122026-175658pc310338-garden-macro.jpg",
+    "medium": "images/medium/31122026-175658pc310338-garden-macro.jpg",
+    "full": "images/full/31122026-175658pc310338-garden-macro.jpg",
+    "original_filename": "31122026_175658PC310338 garden macro.jpg",
+    "caption": "31122026 175658PC310338 garden macro",
+    "title": "Jumping Spider on a Leaf: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:56:58"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "sample_of": "31122026_175658PC310338 garden macr jumping spider 5stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/31122026-175719pc310363-garden-macro-jumping-spider-14stacked.jpg",
+    "medium": "images/medium/31122026-175719pc310363-garden-macro-jumping-spider-14stacked.jpg",
+    "full": "images/full/31122026-175719pc310363-garden-macro-jumping-spider-14stacked.jpg",
+    "original_filename": "31122026_175719PC310363 garden macro jumping spider 14stacked.jpg",
+    "caption": "31122026 175719PC310363 garden macro jumping spider 14stacked",
+    "title": "Jumping Spider on a Leaf II",
+    "description": "The same jumping spider facing the camera, its big front eyes and striped abdomen in view. 14-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:57:19"
+    },
+    "size": [
+      5002,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.03276047261009667,
+      0.943778801843318,
+      0.8549946294307197
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "links": [
+      {
+        "label": "Jumping spider",
+        "url": "https://en.wikipedia.org/wiki/Jumping_spider"
+      }
+    ],
+    "samples": [
+      "31122026_175719PC310363 garden macro.jpg"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/31122026-175719pc310363-garden-macro.jpg",
+    "medium": "images/medium/31122026-175719pc310363-garden-macro.jpg",
+    "full": "images/full/31122026-175719pc310363-garden-macro.jpg",
+    "original_filename": "31122026_175719PC310363 garden macro.jpg",
+    "caption": "31122026 175719PC310363 garden macro",
+    "title": "Jumping Spider on a Leaf II: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 17:57:19"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "sample_of": "31122026_175719PC310363 garden macro jumping spider 14stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/31122026-180447pc310506-garden-macro-egg-sack-25stacked.jpg",
+    "medium": "images/medium/31122026-180447pc310506-garden-macro-egg-sack-25stacked.jpg",
+    "full": "images/full/31122026-180447pc310506-garden-macro-egg-sack-25stacked.jpg",
+    "original_filename": "31122026_180447PC310506 garden macro egg sack 25stacked.jpg",
+    "caption": "31122026 180447PC310506 garden macro egg sack 25stacked",
+    "title": "Hanging Egg Sac",
+    "description": "A round spider egg sac hanging on a silk stalk from the underside of a leaf. 25-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 18:04:47"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "samples": [
+      "31122026_180447PC310506 garden macro.jpg"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/31122026-180447pc310506-garden-macro.jpg",
+    "medium": "images/medium/31122026-180447pc310506-garden-macro.jpg",
+    "full": "images/full/31122026-180447pc310506-garden-macro.jpg",
+    "original_filename": "31122026_180447PC310506 garden macro.jpg",
+    "caption": "31122026 180447PC310506 garden macro",
+    "title": "Hanging Egg Sac: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 18:04:47"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "sample_of": "31122026_180447PC310506 garden macro egg sack 25stacked.jpg"
+  },
+  {
+    "thumb": "images/thumbs/31122026-180919pc310760-garden-macro-egg-sack-74stacked.jpg",
+    "medium": "images/medium/31122026-180919pc310760-garden-macro-egg-sack-74stacked.jpg",
+    "full": "images/full/31122026-180919pc310760-garden-macro-egg-sack-74stacked.jpg",
+    "original_filename": "31122026_180919PC310760 garden macro egg sack 74stacked.jpg",
+    "caption": "31122026 180919PC310760 garden macro egg sack 74stacked",
+    "title": "Hanging Egg Sac II",
+    "description": "Closer in on the hanging egg sac: pale silk dotted with brown, wiry threads. 74-photo stack, combined in Zerene Stacker.",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 18:09:19"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "samples": [
+      "31122026_180919PC310760 garden macro.jpg"
+    ]
+  },
+  {
+    "thumb": "images/thumbs/31122026-180919pc310760-garden-macro.jpg",
+    "medium": "images/medium/31122026-180919pc310760-garden-macro.jpg",
+    "full": "images/full/31122026-180919pc310760-garden-macro.jpg",
+    "original_filename": "31122026_180919PC310760 garden macro.jpg",
+    "caption": "31122026 180919PC310760 garden macro",
+    "title": "Hanging Egg Sac II: Example Slice",
+    "description": "Sample stack slice",
+    "category": "Gladesville",
+    "subcategory": "Garden",
+    "location": "Home",
+    "settings": {
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": 200,
+      "focal": "90mm",
+      "lens": "OM 90mm F3.5",
+      "camera": "OM-1MarkII",
+      "datetime": "2026:12:31 18:09:19"
+    },
+    "size": [
+      5184,
+      3888
+    ],
+    "medium_crop": null,
+    "medium_frame": [
+      0.028110599078341014,
+      0.033776301218161685,
+      0.943778801843318,
+      0.8504983388704319
+    ],
+    "tags": [
+      "nature/bugs/spiders"
+    ],
+    "sample_of": "31122026_180919PC310760 garden macro egg sack 74stacked.jpg"
   }
 ]
