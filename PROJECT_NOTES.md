@@ -41,6 +41,30 @@ that read from the photographer's local Camera Roll.
     date labels only where they fit, newest first; dots are centred with a
     transform and have a tooltip with date and count.
 
+- **8 Dec mantis + 31 Dec garden macro (2027-01-01, local session, PR from
+  `claude/add-mantis-and-new-year-photos`)**: 8 Zerene JPG stacks + slices,
+  all default Garden (Home pin). Titles are Claude's suggestions, confirmed
+  as a plan by the photographer:
+  - 8 Dec: **Mantis Silhouette** (70 stack) and **Mantis Face** (99 stack,
+    MC-20), paired with single-frame TIFFs via `SOURCE_MAP`. New `WIKI_MANTIS`
+    link (order page; no species ID) and a "Mantis" `TITLE_RULES` entry
+    (Bugs > Other). These are the mantis stacks promised after Wasp's Larder.
+  - 31 Dec: **Spider and Beetle** I/II (11 stacks; new rule tags both Spiders
+    and Beetles; the beetle is probably a Christmas beetle and the spider is
+    unidentified, so no links), **Jumping Spider on a Leaf** I/II (5 and 14
+    stacks, `WIKI_JUMPING`), **Hanging Egg Sac** I/II (25 and 74 stacks, a
+    stalked egg sac, unidentified, no link).
+  - **The 31 Dec single-frame export JPGs have no EXIF.** The raws live on
+    `D:\photos\2026_12_31\` (new `DPHOTOS` constant), not in Camera Roll, so
+    both each stack and its slice point `SOURCE_MAP` at the `.ORF`, and the
+    pairs are in `SAMPLE_EXTRA`. Check `D:\photos\<date>` for later raws.
+  - Crops: Spider and Beetle II top 1.5% (smear), Jumping Spider on a Leaf
+    II left 3.5% (smear). The others' edges were clean.
+  - Reddit copies (DM mark via `Claude Local Session\watermark.py`, defaults,
+    full res, no border) saved as `52`-`59` in
+    `Pictures\Photo hearts (watermarked)`.
+  - Finding new files: `comm` mis-sorts on this machine and lists old files
+    as new. Diff the sets in Python instead.
 - **6 Dec mud wasp nest (2026-12-09, local session, pushed)**: "Wasp's
   Larder" (95 stack, Zerene JPG + single-frame TIFF via `SOURCE_MAP`, default
   Garden): a mud nest broken open, packed with paralysed jumping spiders, the
